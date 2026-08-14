@@ -1,0 +1,14 @@
+apache-airflow==2.8.1
+numpy<2
+pandas==2.0.3
+protobuf<5,>=4.24
+flask-session<0.6
+psycopg2-binary==2.9.7
+requests==2.31.0
+python-dotenv==1.0.0
+sqlalchemy==1.4.51
+
+dbt-core==1.7.4
+dbt-postgres==1.7.4
+
+pytest==7.4.3

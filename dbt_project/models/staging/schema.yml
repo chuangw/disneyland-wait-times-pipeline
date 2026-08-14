@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: stg_rides
+    columns:
+      - name: ride_name
+        tests: [not_null, unique]
+
+  - name: stg_wait_time_observations
+    columns:
+      - name: ride_name
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_rides')
+              field: ride_name
+      - name: observed_at
+        tests: [not_null]
+      - name: wait_time_minutes
+        tests:
+          - not_null

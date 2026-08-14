@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: rides
+        loaded_at_field: _extracted_at
+      - name: wait_time_observations
+        loaded_at_field: _extracted_at

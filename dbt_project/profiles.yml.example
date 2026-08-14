@@ -1,0 +1,12 @@
+disneyland_wait_times:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('DB_HOST', 'localhost') }}"
+      port: "{{ env_var('DB_PORT', '5432') | as_number }}"
+      user: "{{ env_var('DB_USER', 'pipeline_user') }}"
+      password: "{{ env_var('DB_PASSWORD', 'secure_password') }}"
+      dbname: "{{ env_var('DB_NAME', 'disneyland_analytics') }}"
+      schema: analytics
+      threads: 4
