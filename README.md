@@ -215,6 +215,16 @@ before trusting any un-scoped aggregate query against this schema.
   following weekend, which drifts back toward a more typical crowd. This dataset
   alone can't confirm that explanation.
 
+## Claude Skill: SQL → dbt Staging Model Scaffolder
+
+This repo also includes a custom [Claude Skill](.claude/skills/sql-to-dbt-staging/)
+that automates dbt staging-model scaffolding from a raw table's schema --
+inferring the natural key, deduplication strategy, and test coverage rather
+than just doing syntax conversion (the real difficulty in this kind of
+automation is schema judgment, not SQL syntax). Built from the house style
+observed across both real dbt projects in this portfolio. See its own
+README for details, a worked example, and its test suite.
+
 ## What I'd add with more time
 
 - A second park (Disney California Adventure, `park_id=17` -- same resort, easy
